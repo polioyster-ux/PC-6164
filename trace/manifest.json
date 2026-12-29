@@ -1,0 +1,30 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-6164",
+  "models": [
+    "GPT-6"
+  ],
+  "harness": "OpenAI Codex",
+  "started": "2026-12-28T12:42:10Z",
+  "ended": "2026-12-28T12:49:20Z",
+  "events": 79,
+  "events_with_time": 79,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Scoped to the original PC-6164 research turn through delivery of the proof. Other turns, later publication steps and environment metadata are excluded.",
+    "Public messages and tool events only. No private model reasoning or internal instructions. Helper definitions from earlier turns are outside the excerpt.",
+    "Some catalog lists, third-party web excerpts and rendered page images omitted. Original tool output limits apply. Article.pdf is in the repository."
+  ],
+  "removed": {
+    "local paths and runtime identifiers": "redacted"
+  },
+  "sources": [
+    {
+      "file": "codex-session-prefix.jsonl",
+      "sha256": "a916bdd0d1447104dbb6a8db6184f36a288f541a04823e3a93b53dbcc52d6867",
+      "records": 2292
+    }
+  ]
+}
